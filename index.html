@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rekrutmen – PT Pratama Abadi Industri</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="badge">Lowongan Aktif 2025</div>
+      <h1>Bergabunglah Bersama<br><span>PT Pratama Abadi Industri</span></h1>
+      <p>Produsen sepatu olahraga terkemuka di Tangerang membuka kesempatan karir untuk posisi <strong>Operator Produksi (Team Member)</strong>. Daftarkan diri Anda sekarang.</p>
+      <div class="notice-bar">
+        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="#F7DC6F" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Proses seleksi ini <strong style="color:#F7DC6F;">&nbsp;TIDAK DIPUNGUT BIAYA APAPUN&nbsp;</strong> — waspadai penipuan.
+      </div>
+    </div>
+  </div>
+
+  <!-- STEPS -->
+  <div class="steps" id="steps-bar">
+    <div class="step active" data-step="1">
+      <div class="step-num">1</div>
+      <div class="step-label">Data Pribadi</div>
+    </div>
+    <div class="step-arrow">›</div>
+    <div class="step" data-step="2">
+      <div class="step-num">2</div>
+      <div class="step-label">Alamat</div>
+    </div>
+    <div class="step-arrow">›</div>
+    <div class="step" data-step="3">
+      <div class="step-num">3</div>
+      <div class="step-label">Informasi Lain</div>
+    </div>
+    <div class="step-arrow">›</div>
+    <div class="step" data-step="4">
+      <div class="step-num">4</div>
+      <div class="step-label">Pengalaman Kerja</div>
+    </div>
+    <div class="step-arrow">›</div>
+    <div class="step" data-step="5">
+      <div class="step-num">5</div>
+      <div class="step-label">Dokumen & Kirim</div>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="container">
+
+    <!-- PROGRESS -->
+    <div class="form-wrap" id="form-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+
+      <!-- FORM -->
+      <form id="recruitment-form" novalidate>
+
+        <!-- SECTION 1: DATA PRIBADI -->
+        <div class="form-section" data-section="1">
+          <div class="form-card">
+            <div class="form-card-header">
+              <div class="icon">👤</div>
+              <div>
+                <h2>Data Pribadi</h2>
+                <p>Isi sesuai dengan KTP Anda</p>
+              </div>
+            </div>
+            <div class="form-body">
+              <div class="grid-2" style="margin-bottom:20px">
+                <div class="field span-2" id="f-nik">
+                  <label>NIK KTP <span class="req">*</span></label>
+                  <input type="text" id="nik" name="nik" maxlength="16" placeholder="16 digit nomor KTP" inputmode="numeric">
+                  <span class="hint">Harus tepat 16 digit angka</span>
+                  <span class="err-msg">NIK harus tepat 16 digit angka.</span>
+                </div>
+                <div class="field span-2" id="f-nama">
+                  <label>Nama Lengkap <span class="req">*</span></label>
+                  <input type="text" id="nama" name="nama" placeholder="Sesuai KTP">
+                  <span class="err-msg">Nama lengkap wajib diisi.</span>
+                </div>
+                <div class="field" id="f-tempat">
+                  <label>Tempat Lahir <span class="req">*</span></label>
+                  <input type="text" id="tempat_lahir" name="tempat_lahir" placeholder="Kota tempat lahir">
+                  <span class="err-msg">Tempat lahir wajib diisi.</span>
+                </div>
+                <div class="field" id="f-tanggal">
+                  <label>Tanggal Lahir <span class="req">*</span></label>
+                  <input type="date" id="tanggal_lahir" name="tanggal_lahir">
+                  <span class="err-msg">Tanggal lahir wajib diisi.</span>
+                </div>
+              </div>
+
+              <div class="field" id="f-gender" style="margin-bottom:20px">
+                <label>Jenis Kelamin <span class="req">*</span></label>
+                <div class="radio-group" id="gender-group">
+                  <label class="radio-pill">
+                    <input type="radio" name="gender" value="Laki-laki"> Laki-laki
+                  </label>
+                  <label class="radio-pill">
+                    <input type="radio" name="gender" value="Perempuan"> Perempuan
+                  </label>
+                </div>
+                <span class="err-msg" id="gender-err">Pilih jenis kelamin.</span>
+              </div>
+
+              <div class="grid-2">
+                <div class="field" id="f-agama">
+                  <label>Agama <span class="req">*</span></label>
+                  <select id="agama" name="agama">
+                    <option value="">-- Pilih Agama --</option>
+                    <option>Islam</option>
+                    <option>Kristen Protestan</option>
+                    <option>Kristen Katolik</option>
+                    <option>Hindu</option>
+                    <option>Buddha</option>
+                    <option>Konghucu</option>
+                  </select>
+                  <span class="err-msg">Agama wajib dipilih.</span>
+                </div>
+                <div class="field" id="f-status">
+                  <label>Status Perkawinan <span class="req">*</span></label>
+                  <select id="status" name="status">
+                    <option value="">-- Pilih Status --</option>
+                    <option>Belum Menikah</option>
+                    <option>Menikah</option>
+                    <option>Cerai</option>
+                    <option>Duda/Janda</option>
+                  </select>
+                  <span class="err-msg">Status perkawinan wajib dipilih.</span>
+                </div>
+                <div class="field" id="f-anak">
+                  <label>Jumlah Tanggungan Anak <span class="req">*</span></label>
+                  <select id="anak" name="anak">
+                    <option value="">-- Pilih --</option>
+                    <option>0</option><option>1</option><option>2</option>
+                    <option>3</option><option>4</option><option>5+</option>
+                  </select>
+                  <span class="err-msg">Wajib dipilih.</span>
+                </div>
+                <div class="field" id="f-pendidikan">
+                  <label>Pendidikan Terakhir <span class="req">*</span></label>
+                  <select id="pendidikan" name="pendidikan">
+                    <option value="">-- Pilih --</option>
+                    <option>SD</option><option>SMP</option><option>SMA/SMK</option>
+                    <option>D1</option><option>D2</option><option>D3</option>
+                    <option>S1</option><option>S2</option><option>S3</option>
+                  </select>
+                  <span class="err-msg">Pendidikan terakhir wajib dipilih.</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 2: ALAMAT -->
+        <div class="form-section" data-section="2" style="display:none">
+          <div class="form-card">
+            <div class="form-card-header">
+              <div class="icon">📍</div>
+              <div>
+                <h2>Alamat Domisili</h2>
+                <p>Pastikan sesuai dengan KTP</p>
+              </div>
+            </div>
+            <div class="form-body">
+              <div class="field" id="f-alamat" style="margin-bottom:20px">
+                <label>Alamat Lengkap <span class="req">*</span></label>
+                <textarea id="alamat" name="alamat" placeholder="Nama jalan, nomor rumah, dll."></textarea>
+                <span class="err-msg">Alamat wajib diisi.</span>
+              </div>
+              <div class="grid-3" style="margin-bottom:20px">
+                <div class="field" id="f-rt">
+                  <label>RT <span class="req">*</span></label>
+                  <input type="text" id="rt" name="rt" maxlength="3" placeholder="001" inputmode="numeric">
+                  <span class="hint">3 angka, contoh: 001</span>
+                  <span class="err-msg">Format RT tidak valid.</span>
+                </div>
+                <div class="field" id="f-rw">
+                  <label>RW <span class="req">*</span></label>
+                  <input type="text" id="rw" name="rw" maxlength="3" placeholder="002" inputmode="numeric">
+                  <span class="hint">3 angka, contoh: 002</span>
+                  <span class="err-msg">Format RW tidak valid.</span>
+                </div>
+                <div class="field" id="f-kecamatan">
+                  <label>Kecamatan <span class="req">*</span></label>
+                  <input type="text" id="kecamatan" name="kecamatan" placeholder="Nama kecamatan">
+                  <span class="err-msg">Kecamatan wajib diisi.</span>
+                </div>
+                <div class="field" id="f-kelurahan">
+                  <label>Kelurahan <span class="req">*</span></label>
+                  <input type="text" id="kelurahan" name="kelurahan" placeholder="Nama kelurahan">
+                  <span class="err-msg">Kelurahan wajib diisi.</span>
+                </div>
+                <div class="field" id="f-kota">
+                  <label>Kabupaten/Kota <span class="req">*</span></label>
+                  <input type="text" id="kota" name="kota" placeholder="Kabupaten/Kota">
+                  <span class="err-msg">Kota wajib diisi.</span>
+                </div>
+                <div class="field" id="f-provinsi">
+                  <label>Provinsi <span class="req">*</span></label>
+                  <select id="provinsi" name="provinsi">
+                    <option value="">-- Pilih Provinsi --</option>
+                    <option>Aceh</option><option>Bali</option><option>Banten</option>
+                    <option>Bengkulu</option><option>DI Yogyakarta</option><option>DKI Jakarta</option>
+                    <option>Gorontalo</option><option>Jambi</option><option>Jawa Barat</option>
+                    <option>Jawa Tengah</option><option>Jawa Timur</option><option>Kalimantan Barat</option>
+                    <option>Kalimantan Selatan</option><option>Kalimantan Tengah</option>
+                    <option>Kalimantan Timur</option><option>Kalimantan Utara</option>
+                    <option>Kepulauan Bangka Belitung</option><option>Kepulauan Riau</option>
+                    <option>Lampung</option><option>Maluku</option><option>Maluku Utara</option>
+                    <option>Nusa Tenggara Barat</option><option>Nusa Tenggara Timur</option>
+                    <option>Papua</option><option>Papua Barat</option><option>Riau</option>
+                    <option>Sulawesi Barat</option><option>Sulawesi Selatan</option>
+                    <option>Sulawesi Tengah</option><option>Sulawesi Tenggara</option>
+                    <option>Sulawesi Utara</option><option>Sumatera Barat</option>
+                    <option>Sumatera Selatan</option><option>Sumatera Utara</option>
+                  </select>
+                  <span class="err-msg">Provinsi wajib dipilih.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 3: KONTAK & PAJAK -->
+        <div class="form-section" data-section="3" style="display:none">
+          <div class="form-card">
+            <div class="form-card-header">
+              <div class="icon">📞</div>
+              <div>
+                <h2>Kontak & Pajak</h2>
+                <p>Informasi untuk menghubungi Anda</p>
+              </div>
+            </div>
+            <div class="form-body">
+              <div class="grid-2" style="margin-bottom:20px">
+                <div class="field" id="f-hp">
+                  <label>No. HP / WhatsApp Aktif <span class="req">*</span></label>
+                  <input type="tel" id="hp" name="hp" placeholder="08xxxxxxxxxx" inputmode="numeric">
+                  <span class="err-msg">Nomor HP wajib diisi.</span>
+                </div>
+                <div class="field" id="f-email">
+                  <label>Email Aktif <span class="req">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="email@contoh.com">
+                  <span class="err-msg">Email tidak valid.</span>
+                </div>
+              </div>
+
+              <hr class="divider">
+
+              <div class="field" id="f-npwp-yn" style="margin-bottom:20px">
+                <label>Apakah sudah memiliki NPWP? <span class="req">*</span></label>
+                <div class="radio-group" id="npwp-yn-group">
+                  <label class="radio-pill">
+                    <input type="radio" name="npwp_yn" value="Ya"> Ya, sudah punya
+                  </label>
+                  <label class="radio-pill">
+                    <input type="radio" name="npwp_yn" value="Tidak"> Belum punya
+                  </label>
+                </div>
+                <span class="err-msg" id="npwp-yn-err">Pilih salah satu.</span>
+              </div>
+
+              <!-- NOTICE NPWP (Muncul jika pilih Tidak) -->
+              <div id="npwp-notice" class="info-notice" style="display:none; margin-bottom:24px;">
+                <div class="notice-icon">ℹ️</div>
+                <div class="notice-content">
+                  <p>Sebagai Calon Karyawan <strong>PT PRATAMA ABADI INDUSTRI</strong>, persyaratan WAJIB mempunyai NPWP.</p>
+                  <p>Kunjungi situs web di bawah ini untuk Registrasi NPWP Anda:</p>
+                  <a href="https://coretaxdjp.pajak.go.id/registration-portal/id-ID/DigitalAccessRequest" target="_blank" class="notice-link">
+                    Registrasi NPWP Online &rarr;
+                  </a>
+                </div>
+              </div>
+
+              <div id="npwp-field-wrap" style="display:none">
+                <div class="field" id="f-npwp">
+                  <label>Nomor NPWP Aktif <span class="req">*</span></label>
+                  <input type="text" id="npwp" name="npwp" placeholder="XX.XXX.XXX.X-XXX.XXX">
+                  <span class="err-msg">Nomor NPWP wajib diisi jika sudah punya.</span>
+                </div>
+              </div>
+
+              <hr class="divider">
+
+              <div class="field" style="margin-bottom:0">
+                <label>Rekomendasi dari Karyawan PAI (opsional)</label>
+                <input type="text" id="rekomendasi" name="rekomendasi" placeholder="Nama karyawan yang merekomendasikan">
+                <span class="hint">Kosongkan jika tidak ada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 4: PENGALAMAN KERJA -->
+        <div class="form-section" data-section="4" style="display:none">
+          <div class="form-card">
+            <div class="form-card-header">
+              <div class="icon">💼</div>
+              <div>
+                <h2>Pengalaman & Posisi</h2>
+                <p>Riwayat pekerjaan Anda</p>
+              </div>
+            </div>
+            <div class="form-body">
+              <div class="grid-2" style="margin-bottom:20px">
+                <div class="field" id="f-posisi">
+                  <label>Posisi yang Dilamar</label>
+                  <input type="text" id="posisi" name="posisi" value="Operator Produksi (Team Member)" readonly style="background:#f5f5f5;color:var(--muted);">
+                </div>
+                <div class="field" id="f-pengalaman">
+                  <label>Pengalaman Kerja</label>
+                  <select id="pengalaman" name="pengalaman">
+                    <option value="">-- Pilih --</option>
+                    <option>Fresh Graduate / Belum Pernah Bekerja</option>
+                    <option>Kurang dari 1 tahun</option>
+                    <option>1 – 2 tahun</option>
+                    <option>2 – 3 tahun</option>
+                    <option>3 – 5 tahun</option>
+                    <option>Lebih dari 5 tahun</option>
+                  </select>
+                </div>
+              </div>
+
+              <hr class="divider">
+              <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">Perusahaan terakhir (jika ada)</p>
+
+              <div class="grid-2" style="margin-bottom:20px">
+                <div class="field">
+                  <label>Nama Perusahaan Terakhir</label>
+                  <input type="text" id="perusahaan" name="perusahaan" placeholder="Nama perusahaan">
+                </div>
+                <div class="field">
+                  <label>Posisi Terakhir</label>
+                  <input type="text" id="posisi_terakhir" name="posisi_terakhir" placeholder="Jabatan/posisi">
+                </div>
+                <div class="field">
+                  <label>Lama Bekerja</label>
+                  <input type="text" id="lama_kerja" name="lama_kerja" placeholder="Contoh: 2 tahun 3 bulan">
+                </div>
+              </div>
+
+              <hr class="divider">
+
+              <div class="field" id="f-pernah-pai" style="margin-bottom:20px">
+                <label>Apakah pernah bekerja di PT Pratama Abadi Industri? <span class="req">*</span></label>
+                <div class="radio-group" id="pernah-pai-group">
+                  <label class="radio-pill">
+                    <input type="radio" name="pernah_pai" value="Ya"> Ya, pernah
+                  </label>
+                  <label class="radio-pill">
+                    <input type="radio" name="pernah_pai" value="Tidak"> Belum pernah
+                  </label>
+                </div>
+                <span class="err-msg" id="pernah-pai-err">Pilih salah satu.</span>
+              </div>
+
+              <div id="pai-history-wrap" style="display:none">
+                <div class="field">
+                  <label>Kapan Terakhir Bekerja & Di Bagian Apa?</label>
+                  <textarea id="riwayat_pai" name="riwayat_pai" placeholder="Contoh: Terakhir bekerja Januari 2023, di bagian cutting produksi..."></textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 5: DOKUMEN -->
+        <div class="form-section" data-section="5" style="display:none">
+          <div class="form-card">
+            <div class="form-card-header">
+              <div class="icon">📎</div>
+              <div>
+                <h2>Upload Dokumen</h2>
+                <p>Format PDF, DOC, atau gambar (maks. 5MB)</p>
+              </div>
+            </div>
+            <div class="form-body">
+
+              <div id="pai-doc-section" style="display:none; margin-bottom:24px;">
+                <div class="field">
+                  <label>Surat Pengalaman Kerja di PT PAI</label>
+                  <div class="file-drop" id="drop-surat">
+                    <input type="file" id="file_surat" name="file_surat" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+                    <div class="upload-icon">📄</div>
+                    <p>Klik atau seret file ke sini</p>
+                    <p>PDF, DOC, JPG, PNG — maks. 5MB</p>
+                    <div class="file-name" id="surat-name"></div>
+                  </div>
+                </div>
+                <hr class="divider">
+              </div>
+
+              <div class="field" id="f-cv">
+                <label>CV / Surat Lamaran <span class="req">*</span></label>
+                <div class="file-drop" id="drop-cv">
+                  <input type="file" id="file_cv" name="file_cv" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+                  <div class="upload-icon">📋</div>
+                  <p>Klik atau seret file ke sini</p>
+                  <p>PDF, DOC, JPG, PNG — maks. 5MB</p>
+                  <div class="file-name" id="cv-name"></div>
+                </div>
+                <span class="err-msg" id="cv-err">CV / surat lamaran wajib diupload.</span>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- SUBMIT -->
+          <div class="submit-wrap">
+            <div class="alert" id="form-alert">
+              <span>⚠️</span>
+              <div id="alert-msg"></div>
+            </div>
+            <div class="submit-notice">
+              ⚠️ <strong>Perhatian:</strong> Dengan mengirimkan formulir ini, Anda menyetujui bahwa data yang diisi adalah benar dan dapat diverifikasi. Informasi pribadi Anda akan diproses sesuai kebutuhan rekrutmen PT Pratama Abadi Industri.
+            </div>
+            <button type="submit" class="btn-submit" id="btn-submit">
+              <span class="btn-text">📤 &nbsp; Kirim Lamaran Saya</span>
+              <div class="spinner"></div>
+            </button>
+          </div>
+        </div>
+
+        <!-- NAV BUTTONS -->
+        <div style="display:flex; gap:12px; justify-content:space-between; margin-top:24px;">
+          <button type="button" id="btn-prev" style="display:none; padding:12px 28px; border:1.5px solid var(--border); background:white; border-radius:var(--radius); font-family:'DM Sans',sans-serif; font-size:14px; cursor:pointer;">← Sebelumnya</button>
+          <div style="flex:1"></div>
+          <button type="button" id="btn-next" style="padding:12px 28px; background:var(--red); color:white; border:none; border-radius:var(--radius); font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; cursor:pointer;">Lanjut →</button>
+        </div>
+
+      </form>
+    </div>
+
+    <!-- SUCCESS -->
+    <div class="success-screen" id="success-screen">
+      <div class="success-icon">✅</div>
+      <h2>Lamaran Berhasil Dikirim!</h2>
+      <p>Terima kasih telah mendaftar di <strong>PT Pratama Abadi Industri</strong>. Tim HR kami akan meninjau lamaran Anda dan menghubungi jika memenuhi kualifikasi. Harap tunggu informasi selanjutnya.</p>
+      <p style="margin-top:16px;font-size:13px;color:#aaa;">Cek email/WhatsApp Anda secara berkala.</p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 PT Pratama Abadi Industri &nbsp;·&nbsp; Jl. Industri, Tangerang, Banten &nbsp;·&nbsp; <a href="#">HRD@pratama-abadi.co.id</a></p>
+    <p style="margin-top:6px; font-size:11px;">Proses rekrutmen ini tidak dipungut biaya apapun. Hati-hati terhadap penipuan.</p>
+  </footer>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
